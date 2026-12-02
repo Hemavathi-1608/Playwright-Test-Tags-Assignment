@@ -1,0 +1,10 @@
+What is the use of Test Tags in Playwright ?
+Test Tags are used to group and organize test cases such as smoke,sanity,and regression. They help us run or exclude specific groups of tests.
+
+What is the terminal command to list only sanity test file?
+npx playwright test --grep "@sanity" --list
+This lists the test cases having the @sanity tag.
+
+How will u run both sanity and smoke test cases only ?
+npx playwright test --grep "@smoke | @sanity"
+This runs the test cases tagged with smoke or sanity.
